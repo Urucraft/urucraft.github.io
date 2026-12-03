@@ -1,10 +1,249 @@
 <!doctype html>
 <html lang="es-UY">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{margin:0;background:#f4f7fb;color:#1a283a;font:1rem/1.65 system-ui,sans-serif}main{max-width:48rem;margin:5vh auto;padding:clamp(1rem,5vw,3rem)}h1,h2{line-height:1.25;color:#142740}a{color:#075593}nav{margin-top:2rem}.mensaje{font-size:clamp(2.75rem,8vw,5.5rem);margin:0 0 3rem;overflow-wrap:break-word}</style><title>Automatizaciones CRM</title></head>
-<body><main>
-<h1 class="mensaje">AGUS GOTY jugas a algo?</h1>
-<h2>Automatizaciones CRM</h2>
-<p>Conjunto de scripts y flujos de trabajo para registrar y dar seguimiento a consultas comerciales.</p>
-<p>La integración usa Gmail para procesar mensajes seleccionados y preparar comunicaciones, Google Sheets para consultar y actualizar registros del CRM y Google Drive para organizar archivos asociados a esos registros.</p>
-<nav><a href="./privacidad.html">Política de privacidad</a></nav></main></body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agus goty jugas a algo?</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101221; color: #f7f5ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(ellipse at 50% 0, #332457, #101221 70%); min-height: 100svh; }
+    main { width: min(100%, 70rem); margin: auto; padding: 2rem clamp(1.1rem, 5vw, 4rem); }
+    [hidden] { display: none !important; }
+    .portada, .gatito { min-height: calc(100svh - 4rem); display: grid; align-content: center; justify-items: center; gap: 1.5rem; text-align: center; }
+    h1, h2 { margin: 0; font-weight: 850; line-height: 1.08; letter-spacing: -.055em; }
+    h1 { max-width: 13ch; font-size: clamp(3rem, 10vw, 7.5rem); }
+    h2 { font-size: clamp(3.3rem, 8vw, 6.5rem); }
+    .respuestas { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+    button, .steam { border: 1px solid #82749c; border-radius: .85rem; background: #242139; color: inherit; padding: .8rem 1.15rem; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; }
+    .si { border-color: #c9fb84; background: #c9fb84; color: #19230e; }
+    button:hover, .steam:hover { filter: brightness(1.2); }
+    :focus-visible { outline: 3px solid #d8c2ff; outline-offset: 4px; }
+    .juegos { padding-block: 1rem; }
+    .cabecera { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.4rem; }
+    input { width: min(100%, 28rem); border: 1px solid #82749c; border-radius: .7rem; padding: .75rem 1rem; background: #242139; color: inherit; font: inherit; }
+    input::placeholder { color: #c6bfd3; }
+    ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .55rem; }
+    li { border: 1px solid #504761; border-radius: .65rem; padding: .65rem .8rem; background: #19172b; }
+    .gatito img { display: block; max-width: min(100%, 26rem); height: auto; border-radius: 1rem; }
+    .catalogo, .gif-alternativo { color: #d8c2ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="portada" id="portada">
+      <h1 tabindex="-1">Agus goty jugas a algo?</h1>
+      <div class="respuestas">
+        <button class="si" type="button" data-vista="juegos">Sí</button>
+        <button type="button" data-vista="gatito">No</button>
+        <a class="steam" href="steam://run/813780">Soy el gordo mati</a>
+      </div>
+    </section>
+
+    <section class="juegos" id="juegos" hidden>
+      <div class="cabecera">
+        <h2 tabindex="-1">a cual?</h2>
+        <button type="button" data-vista="portada">Volver</button>
+      </div>
+      <input id="buscar" type="search" aria-label="Buscar un juego de Paradox Interactive" placeholder="Buscar un juego…">
+      <p id="sin-resultados" hidden>No hay juegos con ese nombre.</p>
+      <ul id="titulos" aria-label="Juegos de Paradox Interactive">
+          <li>A Game of Dwarves</li>
+          <li>Achtung Panzer: Kharkov 1943</li>
+          <li>Across the Obelisk</li>
+          <li>Afterworld</li>
+          <li>Age of Wonders 4</li>
+          <li>Age of Wonders: Planetfall</li>
+          <li>Ageod's American Civil War</li>
+          <li>Airfix Dogfighter</li>
+          <li>Ancient Space</li>
+          <li>Arsenal of Democracy</li>
+          <li>BattleTech</li>
+          <li>Birth of America</li>
+          <li>Birth of America II: Wars in America</li>
+          <li>Chariots of War</li>
+          <li>Cities in Motion</li>
+          <li>Cities in Motion 2</li>
+          <li>Cities: Skylines</li>
+          <li>Cities: Skylines II</li>
+          <li>City Life 2008 Edition</li>
+          <li>Combat Mission: Shock Force</li>
+          <li>Commander: Conquest of the Americas</li>
+          <li>Crusader Kings</li>
+          <li>Crusader Kings II</li>
+          <li>Crusader Kings III</li>
+          <li>Crusaders: Thy Kingdom Come</li>
+          <li>Darfall</li>
+          <li>Dark Horizon</li>
+          <li>Darkest Hour</li>
+          <li>Defenders of Ardania</li>
+          <li>Diplomacy</li>
+          <li>Dragonfire: The Well of Souls</li>
+          <li>Dreamlords</li>
+          <li>Dungeonland</li>
+          <li>East India Company</li>
+          <li>Elven Legacy</li>
+          <li>Empire of Sin</li>
+          <li>Escape The Mad Empire</li>
+          <li>Europa Universalis</li>
+          <li>Europa Universalis II</li>
+          <li>Europa Universalis III</li>
+          <li>Europa Universalis IV</li>
+          <li>Europa Universalis V</li>
+          <li>Europa Universalis: Crown of the North</li>
+          <li>Europa Universalis: Rome</li>
+          <li>For the Glory</li>
+          <li>Fort Zombie</li>
+          <li>FOUNDRY</li>
+          <li>Frontline: Fields of Thunder</li>
+          <li>Galactic Assault: Prisoner of Power</li>
+          <li>Galactic Civilizations II: Dread Lords</li>
+          <li>Gettysburg: Armored Warfare</li>
+          <li>Hearts of Iron</li>
+          <li>Hearts of Iron II</li>
+          <li>Hearts of Iron III</li>
+          <li>Hearts of Iron IV</li>
+          <li>Imperator: Rome</li>
+          <li>Impire</li>
+          <li>Infinity Empire</li>
+          <li>King Arthur II: The Role-playing Wargame</li>
+          <li>King Arthur: The Role-playing Wargame</li>
+          <li>Knights of Honor</li>
+          <li>Knights of Pen &amp; Paper</li>
+          <li>Knights of Pen &amp; Paper 2</li>
+          <li>Lead and Gold</li>
+          <li>Legio</li>
+          <li>Legion</li>
+          <li>LEGO® Skylines</li>
+          <li>Leviathan: Warships</li>
+          <li>Lionheart: Kings' Crusade</li>
+          <li>Lost Empire</li>
+          <li>Lost Empire: Immortals</li>
+          <li>Magicka</li>
+          <li>Magicka 2</li>
+          <li>Magicka: Dungeons and Daemons</li>
+          <li>Magicka: The Other Side of the Coin</li>
+          <li>Magicka: The Stars are Left</li>
+          <li>Majesty 2: Battles of Ardania</li>
+          <li>Majesty 2: Kingmaker</li>
+          <li>Majesty 2: Monster Kingdom</li>
+          <li>Majesty 2: The Fantasy Kingdom Sim</li>
+          <li>Majesty: The Fantasy Kingdom Sim</li>
+          <li>Majesty: The Northern Expansion</li>
+          <li>March of the Eagles</li>
+          <li>Millennia</li>
+          <li>Mount &amp; Blade</li>
+          <li>Mount &amp; Blade: Warband</li>
+          <li>Mount &amp; Blade: With Fire &amp; Sword</li>
+          <li>Napoleon's Campaigns</li>
+          <li>Naval War: Arctic Circle</li>
+          <li>Nexus 5X</li>
+          <li>Penumbra: Black Plague</li>
+          <li>Penumbra: Overture</li>
+          <li>Perimeter: Emperor's Testament</li>
+          <li>Pillars of Eternity</li>
+          <li>Pirates of Black Cove</li>
+          <li>Pride of Nations</li>
+          <li>Prison Architect 2</li>
+          <li>Prison Architect: Mobile</li>
+          <li>Restaurant Empire 2</li>
+          <li>Rise of Prussia</li>
+          <li>Rush for Berlin</li>
+          <li>Salem</li>
+          <li>Sengoku</li>
+          <li>Shadowrun: Trilogy</li>
+          <li>Ship Simulator Extremes</li>
+          <li>Silent Heroes</li>
+          <li>Space Trash Scavenger</li>
+          <li>Star Trek: Infinite</li>
+          <li>STARDEUS</li>
+          <li>Starvoid</li>
+          <li>Steel Division: Normandy 44</li>
+          <li>Stellaris</li>
+          <li>Stranded: Alien Dawn</li>
+          <li>Supreme Ruler 1936</li>
+          <li>Supreme Ruler 2020</li>
+          <li>Supreme Ruler 2020: Global Crisis</li>
+          <li>Supreme Ruler Cold War</li>
+          <li>Supreme Ruler Ultimate</li>
+          <li>Surviving Mars</li>
+          <li>Surviving Mars: Relaunched</li>
+          <li>Surviving the Abyss</li>
+          <li>Surviving the Aftermath</li>
+          <li>Svea Rike</li>
+          <li>Svea Rike II</li>
+          <li>Sword of the Stars II: The Lords of Winter</li>
+          <li>Take Command: 2nd Manassas</li>
+          <li>Tarr Chronicles</li>
+          <li>The Lamplighters League</li>
+          <li>The Showdown Effect</li>
+          <li>Tlatoani: Aztec Cities</li>
+          <li>Trainz</li>
+          <li>Transport Fever 3</li>
+          <li>Two Thrones</li>
+          <li>Tyranny</li>
+          <li>UFO: Extraterrestrials</li>
+          <li>Valhalla Chronicles</li>
+          <li>Vampire: The Masquerade - Bloodlines 2</li>
+          <li>Victoria</li>
+          <li>Victoria 3</li>
+          <li>Victoria II</li>
+          <li>War of the Roses</li>
+          <li>War of the Vikings</li>
+          <li>Warlock II: The Exiled</li>
+          <li>Warlock: Master of the Arcane</li>
+          <li>Woody Two-Legs: Attack of the Zombie Pirates</li>
+          <li>World War One</li>
+      </ul>
+      <a class="catalogo" href="https://www.paradoxinteractive.com/our-games/all-games?Product+type=Full+Game">Catálogo oficial de Paradox Interactive</a>
+    </section>
+
+    <section class="gatito" id="gatito" hidden>
+      <img id="gif-gatito" alt="Un gatito con lágrimas en los ojos" tabindex="-1">
+      <a class="gif-alternativo" id="gif-alternativo" href="https://tenor.com/view/cat-crying-gif-16491380273725326987" hidden>Ver el GIF del gatito</a>
+      <button type="button" data-vista="portada">Volver</button>
+    </section>
+  </main>
+  <script>
+    const vistas = document.querySelectorAll('main > section');
+    const buscar = document.querySelector('#buscar');
+    const titulos = Array.from(document.querySelectorAll('#titulos li'));
+    const sinResultados = document.querySelector('#sin-resultados');
+    const gato = document.querySelector('#gif-gatito');
+    const gifAlternativo = document.querySelector('#gif-alternativo');
+
+    function mostrar(id) {
+      const vista = document.getElementById(id);
+      for (const seccion of vistas) seccion.hidden = seccion !== vista;
+      window.scrollTo(0, 0);
+      vista.querySelector('[tabindex="-1"]').focus();
+      if (id === 'gatito' && !gato.hasAttribute('src')) {
+        gato.src = 'https://media1.tenor.com/m/5N0m-99IRosAAAAC/cat-crying.gif';
+      }
+    }
+
+    for (const boton of document.querySelectorAll('[data-vista]')) {
+      boton.addEventListener('click', () => mostrar(boton.dataset.vista));
+    }
+
+    gato.addEventListener('error', () => {
+      gato.hidden = true;
+      gifAlternativo.hidden = false;
+    });
+
+    function textoBuscable(texto) {
+      return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    }
+
+    buscar.addEventListener('input', () => {
+      const consulta = textoBuscable(buscar.value);
+      let encontrados = 0;
+      for (const titulo of titulos) {
+        titulo.hidden = !textoBuscable(titulo.textContent).includes(consulta);
+        if (!titulo.hidden) encontrados++;
+      }
+      sinResultados.hidden = encontrados > 0;
+    });
+  </script>
+</body>
 </html>
